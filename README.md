@@ -34,7 +34,7 @@ sql/	database schema
 To Deploy Your Server
            Run
 LooneyBin_Altis\LooneyBinStartup
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
 Then
 
 Deploy
